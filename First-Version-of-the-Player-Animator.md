@@ -1,0 +1,1 @@
+![Animator Ellie](https://github.com/THTV/IMP-WS17/blob/master/AnimatorElli.png)
